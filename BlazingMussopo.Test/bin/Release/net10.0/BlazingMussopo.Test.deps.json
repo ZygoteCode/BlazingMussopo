@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "BlazingMussopo.Test/1.0.0": {
+        "dependencies": {
+          "BlazingMussopo": "1.0.0"
+        },
+        "runtime": {
+          "BlazingMussopo.Test.dll": {}
+        }
+      },
+      "BlazingMussopo/1.0.0": {
+        "runtime": {
+          "BlazingMussopo.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BlazingMussopo.Test/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "BlazingMussopo/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
